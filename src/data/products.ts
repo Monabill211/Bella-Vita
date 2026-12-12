@@ -3,7 +3,7 @@ export const products = [
   { id: 2, name: "Hiar Care سيرم ", price: 300, category: "hair", image: "/iamge/IMG-20261207-WA0034.jpg" },
   { id: 3, name: "Argino 500ml ", price: 179, category: "hair", image: "/iamge/WhatsApp Image 2026-03-11 at 7.53.59 PM (1).jpeg" },
   { id: 4, name: " Shea lámagia 100ml   ", price: 149, category: "face", image: "/iamge/WhatsApp Image 2026-03-11 at 7.54.02 PM.jpeg" },
-  { id: 5, name: " body milk 250ml ", price: 200, category: "body", image: "/iamge/WhatsApp Image 2026-03-11 at 7.54.01 PM.jpeg" },
+  { id: 5, name: " body milk 250ml ", price: 200, category: "body", image: "/iamge/IMG-20261207-WA0035.jpg" },
 ];
 
 export const collections = [
